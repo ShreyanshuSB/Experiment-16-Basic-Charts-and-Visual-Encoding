@@ -1,9 +1,8 @@
 ## **Experiment 16**
 
 **Name:** Shreyanshu Swastik Behera  
-**PRN:** 25070123019  
+**PRN:** 25070123149  
 **Batch:** ENTC A1  
-**Institute:** Symbiosis Institute of Technology (SIT), Pune  
 
 ### **Title**
 Foundations of Data Visualization and Visual Encoding Techniques
